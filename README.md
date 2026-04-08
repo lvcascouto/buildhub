@@ -4,7 +4,7 @@
 
 # buildhub
 
-**Landing Page de produto SaaS fictício — desenvolvida com AXIS**
+**Landing Page de produto SaaS fictício**
 
 *Prática de arquitetura Sass com design system, sistema de grid e flexbox, JavaScript vanilla e práticas de acessibilidade*
 
