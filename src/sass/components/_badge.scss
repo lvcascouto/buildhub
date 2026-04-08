@@ -1,0 +1,84 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/functions" as fn;
+@use "../abstracts/mixins" as mix;
+
+
+// ===================================================
+// AXIS — BADGE (Structural Component)
+// Neutral, token-driven, no color assumptions
+// ===================================================
+
+// ---------------------------------------------------
+// Semantic Badge Tokens
+// ---------------------------------------------------
+$font-size-badge:    token.$font-14;
+$font-color-badge:   token.$color-secondary;
+$line-height-badge:  token.$lh-none;
+
+$bg-color-badge:     token.$color-light-opacity;
+$blur-badge:         blur(10px);
+$border-color-badge: token.$color-border;
+$border-rd-badge:    token.$radius-full;
+
+$padding-badge: token.$space-ui-8 token.$space-ui-16;
+$gap-badge:     token.$space-ui-12;
+
+$bg-color-dot:      token.$color-secondary;
+$rd-full-round-dot: token.$radius-full;
+$op0-dot-animation: token.$opacity-0;
+$op1-dot-animation: token.$opacity-100;
+
+// ---------------------------------------------------
+// Badge Default
+// ---------------------------------------------------
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $gap-badge;
+
+  padding: $padding-badge;
+
+  background-color: $bg-color-badge;
+  backdrop-filter: $blur-badge;
+  border: 1px solid $border-color-badge;
+  border-radius: $border-rd-badge;
+
+  font-size: $font-size-badge;
+  line-height: $line-height-badge;
+  color: $font-color-badge;
+  white-space: nowrap;
+  user-select: none;
+  vertical-align: middle;
+  z-index: fn.z(back); 
+
+  // --- O Ponto Pulsante Animado ---
+  &-dot {
+    width: 8px;
+    height: 8px;
+    background-color: $bg-color-dot;
+    border-radius: 50%;
+    position: relative;
+    display: block;
+    
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: $rd-full-round-dot;
+      background-color: inherit;
+      z-index: fn.z(base);      
+      animation: pulse-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+  }
+}
+
+// ---------------------------------------------------
+// KEYFRAMES
+// ---------------------------------------------------
+@keyframes pulse-ping {
+  75%, 100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}

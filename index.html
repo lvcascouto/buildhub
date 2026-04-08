@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- PROJECT IDENTITY -->
+    <title>BuildHub | A plataforma definitiva para times de desenvolvimento</title>
+    <meta name="description" content="Unifique seu código, design e gestão de projetos em um único hub. O BuildHub acelera seu fluxo de trabalho, integra ferramentas essenciais e permite deploys instantâneos." />
+    
+    <meta name="author" content="Lucas Couto" />
+    <meta name="robots" content="index, follow" />
+    <meta name="keywords" content="desenvolvimento, SaaS, produtividade dev, deploy, gestão de projetos, github, vercel, ecossistema tech" />
+    <link rel="canonical" href="https://lucas16716.github.io/buildhub/" />
+
+    <!-- PWA / BROWSER -->
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="msapplication-TileColor" content="#0a0a0a" />
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="BuildHub | A plataforma definitiva para times de desenvolvimento" />
+    <meta property="og:site_name" content="BuildHub" />
+    <meta property="og:description" content="Unifique seu código, design e gestão de projetos em um único hub. O BuildHub acelera seu fluxo de trabalho, integra ferramentas essenciais e permite deploys instantâneos." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lucas16716.github.io/buildhub/" />
+    <meta property="og:locale" content="pt-BR" />
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BuildHub | A plataforma definitiva para times de desenvolvimento" />
+    <meta name="twitter:description" content="Unifique seu código, design e gestão de projetos em um único hub. O BuildHub acelera seu fluxo de trabalho, integra ferramentas essenciais e permite deploys instantâneos." />
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/svg+xml" sizes="32x32" href="assets/favicon/favicon-32x32.svg" />
+    <link rel="apple-touch-icon" href="assets/favicon/favicon-180x180.png" />  
+
+    <!-- STYLES -->
+    <!-- <link rel="stylesheet" href="src/css/main.css" /> Development -->
+    <link rel="stylesheet" href="dist/main.min.css" /> <!-- Production -->
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="header__container container flex justify-between items-center">
+        <a href="#home" class="header__logo" aria-label="BuildHub - voltar para o início da página">
+          <img src="assets/svg/logotipo-buildhub.svg" alt="" width="135" height="35"/>
+        </a>
+        <nav aria-label="Menu principal">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle hide-md-up sr-only" aria-label="Abrir ou fechar menu principal"/>
+          <label for="menu-toggle" class="menu-overlay hide-md-up" aria-hidden="true"></label>
+          <label for="menu-toggle" class="open-menu-toggle hide-md-up block pointer" aria-hidden="true">
+            <img src="assets/svg/icon-hamburger.svg" alt="" width="27" height="27">
+          </label>
+          <label for="menu-toggle" class="close-menu-toggle hide-md-up block pointer" aria-hidden="true">
+              <img src="assets/svg/icon-close.svg" alt="" width="32" height="32">
+          </label>
+          <ul>
+            <li><a class="link is-nav" href="#recursos">Recursos</a></li>
+            <li><a class="link is-nav" href="#resultados">Resultados</a></li>
+            <li><a class="link is-nav" href="#contato">Contato</a></li>
+            <li><button type="button" class="button is-primary from-nav size-md">Login</button></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+     <!-- MAIN CONTENT -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__container container flex justify-center items-center">
+          <div class="hero__content flex flex-col text-center items-center">
+            <div class="hero__text flex flex-col items-center">
+              <p class="badge">
+                <span class="badge-dot" aria-hidden="true"></span>
+                Tecnologia moderna e intuitiva
+              </p>
+              <h1 class="hero__title" id="hero-title">
+                Construa seu futuro em desenvolvimento
+              </h1>
+              <p class="hero__description">
+                Plataforma intuitiva e poderosa para aprender programação. Cursos curados, projetos reais e uma comunidade que cresce junto.
+              </p>
+            </div>
+            <div class="hero__buttons flex">
+              <button type="button" class="button is-primary size-lg">Começar agora</button>
+              <button type="button" class="button is-secondary size-lg">Ver demo</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features" id="recursos" aria-labelledby="features-title">
+        <div class="features__container container flex flex-col">
+          <div class="features__text flex flex-col text-center">
+            <h2 class="features__text-title" id="features-title">
+              Recursos
+            </h2>
+            <p class="features__text-description">
+              Tudo o que você precisa num só lugar, ferramentas e recursos cuidadosamente selecionados para otimizar sua jornada de aprendizado.
+            </p>
+          </div>
+          <ul class="features__grid grid-3 grid-2-md grid-1-sm">
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-cursos">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Cursos Estruturados</h3>
+                <p class="card__description">
+                  Trilhas de aprendizado claras e objetivas, desenhadas por profissionais do mercado.
+                </p>
+              </div>
+            </li>
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-projetos">
+                    <polyline points="16 18 22 12 16 6"/>
+                    <polyline points="8 6 2 12 8 18"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Projetos Práticos</h3>
+                <p class="card__description">
+                  Trabalhe em projetos reais desde o início. Construa portfólio enquanto aprende.
+                </p>
+              </div>
+            </li>
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-comunidade">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Comunidade Ativa</h3>
+                <p class="card__description">
+                  Conecte-se com outros estudantes e profissionais para trocar conhecimento e oportunidades.
+                </p>
+              </div>
+            </li>
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-mentorias">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Mentorias Personalizadas</h3>
+                <p class="card__description">
+                  Acesso a mentores experientes para orientação personalizada em sua jornada de aprendizado.
+                </p>
+              </div>
+            </li>
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-flexivel">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Aprendizado Flexível</h3>
+                <p class="card__description">
+                  Analise seu progresso com dashboards intuitivos e recomendações personalizadas.
+                </p>
+              </div>
+            </li>
+            <li class="card is-interactive">
+              <div class="card__content">
+                <span aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-mercado">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                </span>
+                <h3 class="card__title">Pronto para o Mercado</h3>
+                <p class="card__description">
+                  Desenvolva as habilidades mais demandadas. Conexões com recrutadores de tech.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Features 2 Section -->
+      <section class="features-2" aria-labelledby="features-2-title">
+        <div class="features-2__container container">
+          <div class="features-2__text flex flex-col">
+            <h2 class="features-2__text-title" id="features-2-title">Interface limpa e intuitiva</h2>
+            <p class="features-2__text-description">Nossa interface foi projetada para ser simples, sem distrações e fácil de usar, permitindo que você se concentre no que realmente importa: aprender e crescer.</p>
+          </div>
+          <div class="features-2__card">
+            <div class="card">
+              <ul class="card__content">
+                <li class="showcase-item flex items-center">
+                  <span aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-flexivel">
+                      <circle cx="12" cy="12" r="10"/>
+                      <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                  </span>
+                  <div class="showcase-item-desc">
+                    <h3>Performance</h3>
+                    <small>Velocidade e eficiência</small>
+                  </div>
+                </li>
+                <li class="showcase-item flex items-center">
+                  <span aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-qualidade">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#0a0a0a" />
+                    </svg>
+                  </span>
+                  <div class="showcase-item-desc">
+                    <h3>Qualidade</h3>
+                    <small>Excelência e padrão premium</small>
+                  </div>
+                </li>
+                <li class="showcase-item flex items-center">
+                  <span aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-confiavel">
+                      <circle cx="12" cy="12" r="10" fill="#0a0a0a" stroke="none" />
+                      <path d="M8 12l3 3 6-6" stroke="#ffffff" />
+                    </svg>
+                  </span>
+                  <div class="showcase-item-desc">
+                    <h3>Confiável</h3>
+                    <small>Segurança e estabilidade</small>
+                  </div>
+                </li>
+                <li class="showcase-item flex items-center">
+                  <span aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-intuitivo">
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="4" fill="#0a0a0a" stroke="none" />
+                    </svg>
+                  </span>
+                  <div class="showcase-item-desc">
+                    <h3>Intuitivo</h3>
+                    <small>Facilidade de uso</small>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Section -->
+      <section class="results" id="resultados" aria-labelledby="results-title">
+        <h2 class="results__title sr-only" id="results-title">Resultados</h2>
+        <div class="results__container container">
+          <ul class="results__cards flex justify-center items-center">
+            <li class="card">
+              <div class="card__content is-center">
+                <p class="numbers"><span class="counter" data-target="25">0</span>K+</p>
+                <p>Alunos ativos</p>
+              </div>
+            </li>
+            <li class="card">
+              <div class="card__content is-center">
+                <p class="numbers"><span class="counter" data-target="180">0</span>+</p>
+                <p>Cursos disponíveis</p>
+              </div>
+            </li>
+            <li class="card">
+              <div class="card__content is-center">
+                <p class="numbers"><span class="counter" data-target="95">0</span>%</p>
+                <p>Taxa de conclusão</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Results CTA Section -->
+      <section class="results-cta" aria-labelledby="results-cta-title">
+        <div class="results-cta__container container flex flex-col text-center items-center">
+          <h2 class="results-cta__title" id="results-cta-title">Pronto para começar?</h2>
+          <p class="results-cta__description">Junte-se a milhares de desenvolvedores que já transformaram suas carreiras com BuildHub.</p>
+          <button type="button" class="button is-secondary size-lg">Criar conta grátis</button>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-channels" id="contato" aria-labelledby="contact-title">
+        <div class="contact-channels__container container flex flex-col">
+          <div class="contact-channels__header  flex flex-col">
+            <h2 class="contact-channels__title" id="contact-title">Ainda tem dúvidas?</h2>
+            <p class="contact-channels__description">
+              Esqueça formulários longos. Escolha o seu canal favorito e fale diretamente com a nossa equipe.
+            </p>
+          </div>
+          <ul class="contact-channels__list grid-auto grid-1-sm">
+            <li class="card is-interactive">
+              <a href="mailto:hello@buildhub.com" class="card__content channel-card">
+                <span class="channel-card__info" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <h3>E-mail</h3>
+                <p>hello@buildhub.com</p>
+              </a>
+            </li>
+            <li class="card is-interactive">
+              <a href="tel:+5511999999999" class="card__content channel-card">
+                <span class="channel-card__info" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.28-2.28a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <h3>Telefone</h3>
+                <p>(11) 99999-9999</p>
+              </a>
+            </li>
+            <li class="card is-interactive">
+              <a href="#link-do-discord" class="card__content channel-card">
+                <span class="channel-card__info" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </span>
+                <h3>Comunidade</h3>
+                <p>Junte-se ao nosso Discord</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer__container container">
+        <nav class="footer__nav grid-auto" aria-label="Navegação de rodapé">
+          <div class="footer__column flex flex-col">
+            <p class="footer__title">PRODUTO</p>
+            <ul class="footer__list flex flex-col">
+              <li><a href="#home" class="footer__link link is-footer">Cursos</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Projetos</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Comunidade</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Preços</a></li>
+            </ul>
+          </div>
+          <div class="footer__column flex flex-col">
+            <p class="footer__title">EMPRESA</p>
+            <ul class="footer__list flex flex-col">
+              <li><a href="#home" class="footer__link link is-footer">Sobre</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Blog</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Carreiras</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Contato</a></li>
+            </ul>
+          </div>
+          <div class="footer__column flex flex-col">
+            <p class="footer__title">LEGAL</p>
+            <ul class="footer__list flex flex-col">
+              <li><a href="#home" class="footer__link link is-footer">Privacidade</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Termos</a></li>
+              <li><a href="#home" class="footer__link link is-footer">Cookies</a></li>
+            </ul>
+          </div>
+        </nav>
+        <hr class="footer__divider" aria-hidden="true" />
+        <div class="footer__bottom no-select">
+          <small class="footer__copyright">
+            &copy; 2026 BuildHub. Todos os direitos reservados.
+          </small>
+          <div class="footer__credits">
+            <img src="assets/svg/logotipo-lucascode.svg" alt="Logotipo da LucasCode" width="20" height="20" class="footer__credits-logo" />
+            <small>Desenvolvido por 
+              <a href="https://linkedin.com/in/lucas-coutoti" target="_blank" rel="noopener noreferrer" class="link is-signature" aria-label="LinkedIn Lucas Couto (abre em uma nova aba)">
+                <span>Lucas</span>Couto
+              </a>
+            </small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <!-- <script src="src/js/script.js" defer></script> Development -->
+    <script src="dist/script.min.js" defer></script> <!-- Production -->
+  </body>
+</html>

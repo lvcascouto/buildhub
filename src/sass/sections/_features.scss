@@ -1,0 +1,70 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+
+$bg-section-features: token.$color-white;
+$bg-section-features-2: token.$color-lighter;
+
+$transition-card: token.$duration-300 token.$ease-standard;
+
+.features {
+   background-color: $bg-section-features;
+   scroll-margin-top: 63px;
+
+   &__container { padding-block: token.$section-pad; }
+   &__text { align-self: center; }
+   &__grid { margin-top: token.$gutter; }
+}
+
+.features-2 {
+   background-color: $bg-section-features-2;
+
+   &__container {
+      padding-block: token.$section-pad;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: token.$section-pad;
+      @include mix.respond(md) { grid-template-columns: 1fr; }
+   }
+
+   .features-2__card {
+
+      .card__content { gap: 0; padding-block: 0; }
+
+      .showcase-item {
+         position: relative;
+         margin-inline: -#{token.$gutter};
+         padding: token.$gutter;
+         border-bottom: 1px solid transparent; 
+         border-image-source: linear-gradient(to right, transparent, token.$color-border 30%, transparent);
+         border-image-slice: 1;
+         transition: background-color $transition-card;
+         
+         &::before {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 4px;
+            height: 100%;
+            background-color: token.$color-primary;
+            top: 0;
+            left: -1px;
+            border-radius: token.$radius-sm 0 0 token.$radius-sm;
+            opacity: 0;
+            transform: scaleY(0.5); 
+            transition:
+               opacity $transition-card,
+               transform $transition-card;
+         }
+
+         &:hover {
+            background-color: rgba(token.$color-primary, 0.02);
+
+            &::before {
+               opacity: 1;
+               transform: scaleY(1);
+            }
+         }
+      }
+   }
+}

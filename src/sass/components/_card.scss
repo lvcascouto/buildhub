@@ -1,0 +1,77 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+
+// ===================================================
+// AXIS — CARD (Structural Component)
+// Neutral container, layout-driven
+// ===================================================
+
+// ---------------------------------------------------
+// Semantic Card Token
+// ---------------------------------------------------
+$transition-card: token.$duration-300 token.$ease-standard;
+$bg-color-card: rgba(token.$color-lighter, 0.6);
+$border-color-card: token.$color-border;
+$border-rd-card: token.$radius-md;
+
+$bg-color-card-hover: token.$color-white;
+$border-color-card-hover: token.$color-gray-80;
+$shadow-card-hover: token.$shadow-sm;
+
+$gap-content-card: token.$gutter;
+$pad-content-card: token.$space-ui-24;
+
+// ---------------------------------------------------
+// Card Default
+// ---------------------------------------------------
+.card {
+  @include mix.flex($direction: column);
+  width: 100%;
+  background-color: $bg-color-card;
+  border: 1px solid $border-color-card;
+  border-radius: $border-rd-card;
+
+  transition:
+    background-color $transition-card,
+    border-color $transition-card,
+    box-shadow $transition-card,
+    transform $transition-card;
+
+  // ---------------------------------------------------
+  // Interactive State
+  // ---------------------------------------------------
+  &.is-interactive {
+    @media (hover: hover) {
+      &:hover {
+        background-color: $bg-color-card-hover;
+        border-color: $border-color-card-hover;
+        box-shadow: $shadow-card-hover;
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  // ---------------------------------------------------
+  // Internal Structure
+  // ---------------------------------------------------
+  .card__content {
+    @include mix.flex($direction: column, $gap: $gap-content-card);
+    padding: $pad-content-card;
+
+    // ---------------------------------------------------
+    // Content Alignment Modifiers
+    // ---------------------------------------------------
+    &.is-center {
+      align-items: center;
+      text-align: center;
+    }
+    &.is-start {
+      align-items: flex-start;
+      text-align: start;
+    }
+    &.is-end {
+      align-items: flex-end;
+      text-align: end;
+    }
+  }
+}

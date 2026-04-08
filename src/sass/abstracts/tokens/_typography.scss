@@ -1,0 +1,67 @@
+// ===================================================
+// AXIS — TYPOGRAPHY (Primitive Tokens)
+// Purpose: Define typographic scale and rhythm
+// ===================================================
+
+// ---------------------------------------------------
+// Font Size Scale
+// Modular Proportion: Major Third (1.25) + Traditional UI
+// ---------------------------------------------------
+// --- Micro & Small Text ---
+$font-10: clamp(0.60rem, 0.55vw + 0.49rem, 0.64rem);    // ~9.6px a 10.24px
+$font-12: clamp(0.6875rem, 0.4vw + 0.6rem, 0.75rem);    // ~11px a 12px
+$font-13: clamp(0.75rem, 0.35vw + 0.68rem, 0.8rem);     // ~12px a 12.8px
+$font-14: clamp(0.8125rem, 0.4vw + 0.73rem, 0.875rem);  // ~13px a 14px
+
+// --- Body Text ---
+$font-16: clamp(0.9375rem, 0.45vw + 0.84rem, 1rem);     // ~15px a 16px
+$font-18: clamp(1rem, 0.8vw + 0.84rem, 1.125rem);       // ~16px a 18px
+$font-20: clamp(1.125rem, 0.8vw + 0.96rem, 1.25rem);    // ~18px a 20px
+
+// --- Subheadings ---
+$font-24: clamp(1.25rem, 1.6vw + 0.93rem, 1.5rem);      // ~20px a 24px
+$font-25: clamp(1.25rem, 1.7vw + 0.9rem, 1.5625rem);    // ~20px a 25px
+
+// --- Headings (H3, H2) ---
+$font-31: clamp(1.5rem, 2.5vw + 1rem, 1.953rem);        // ~24px a 31.25px
+$font-32: clamp(1.5rem, 2.5vw + 1rem, 2rem);            // ~24px a 32px
+$font-39: clamp(1.75rem, 3.5vw + 1rem, 2.441rem);       // ~28px a 39.06px
+$font-40: clamp(1.75rem, 4vw + 0.95rem, 2.5rem);        // ~28px a 40px
+
+// --- Display / Hero Titles ---
+$font-48: clamp(2rem, 5vw + 1rem, 3rem);                // ~32px a 48px
+$font-49: clamp(2rem, 5vw + 1rem, 3.051rem);            // ~32px a 48.83px
+$font-61: clamp(2.375rem, 7vw + 0.9rem, 3.815rem);      // ~38px a 61.04px
+$font-64: clamp(2.5rem, 7vw + 1.1rem, 4rem);            // ~40px a 64px
+
+// ---------------------------------------------------
+// Font Weight Scale
+// ---------------------------------------------------
+$weight-100: 100;  // Thin 
+$weight-200: 200;  // Extra Light
+$weight-300: 300;  // Light
+$weight-400: 400;  // Regular
+$weight-500: 500;  // Medium
+$weight-600: 600;  // Semi bold
+$weight-700: 700;  // Bold
+$weight-800: 800;  // Extra Bold
+$weight-900: 900;  // Black
+
+// ---------------------------------------------------
+// Line Height Scale
+// ---------------------------------------------------
+$lh-none:    1;
+$lh-tight:   1.25;
+$lh-normal:  1.5;
+$lh-relaxed: 1.7;
+
+// ---------------------------------------------------
+// Letter Spacing Scale
+// ---------------------------------------------------
+$tracking-tight: -0.02em;
+$tracking-normal: 0;
+$tracking-wide: 0.04em;
+
+// ---------------------------------------------------
+// Semantic Tokens in base/_typography.scss
+// ---------------------------------------------------

@@ -1,0 +1,14 @@
+@use "../abstracts/tokens" as token;
+
+.contact-channels {
+   scroll-margin-top: 63px;
+
+    &__container { padding-block: token.$section-pad; } 
+    &__header { margin-bottom: token.$gutter; }
+    &__list {
+      .card__content {
+         text-decoration: none;
+         gap: calc(token.$gutter / 2);
+      }
+   }
+}

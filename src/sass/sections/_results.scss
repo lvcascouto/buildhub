@@ -1,0 +1,43 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+
+.results {
+   scroll-margin-top: 63px;
+
+    &__container { padding-block: token.$section-pad; } 
+    &__cards {
+      @include mix.respond(sm) { flex-direction: column; }
+
+      .card {
+         background-color: transparent;
+         border: none;
+         position: relative;
+
+         &:not(:first-child)::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 15%;
+            height: 80%;
+            width: 1px;
+            background-image: linear-gradient(to bottom, transparent 0%, token.$color-border 50%, transparent 100%);
+
+               @include mix.respond(sm) {
+               left: 15%;
+               top: -10%;
+               width: 70%;
+               height: 1px;
+               background-image: linear-gradient(to right, transparent, token.$color-border 50%, transparent);
+            }
+         }
+      }
+   }
+}
+
+.results-cta {
+   background-color: token.$color-primary;
+
+   &__container { padding-block: token.$section-pad; }
+   &__title { color: token.$color-white; }
+   &__description { color: token.$color-gray-20; }
+}

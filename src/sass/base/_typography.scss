@@ -1,0 +1,87 @@
+@use "../abstracts/tokens" as token;
+
+// ===================================================
+// AXIS — TYPOGRAPHY BASE
+// ===================================================
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('../assets/fonts/ClashDisplay-Variable.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+// ---------------------------------------------------
+// Semantic Tokens
+// ---------------------------------------------------
+$font-family-base: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+$font-size-base:   token.$font-16;           // Base - Major Third 0
+$font-weight-base: token.$weight-400;        // Regular
+$line-height-base: token.$lh-normal;         // 1.5
+$font-color-base:  token.$color-neutral;     // Cinza - Texto padrão
+
+$font-weight-heading: token.$weight-700;     // Bold
+$line-height-heading: token.$lh-none;        // 1
+$letter-spc-heading:  token.$tracking-tight; // -0.02em
+$font-color-heading: token.$color-primary;
+
+$font-size-h1: token.$font-61;               
+$font-bg-h1: token.$gradient-primary;        // Gradient - Primary
+$font-size-h2: token.$font-48;
+$font-size-h3: token.$font-20;
+$font-size-h4: token.$font-16;
+
+$font-size-small: token.$font-13;
+
+$font-family-signature: 'Clash Display', Arial, sans-serif;
+$font-size-signature: token.$font-10;
+$font-weight-signature: token.$weight-800;
+$letter-spc-signature: token.$tracking-normal;
+
+// ---------------------------------------------------
+// Default Typography
+// ---------------------------------------------------
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: $font-family-base;
+  font-size:   $font-size-base;
+  font-weight: $font-weight-base;
+  line-height: $line-height-base;
+  color: $font-color-base;
+}
+
+// ---------------------------------------------------
+// Headings
+// ---------------------------------------------------
+h1, h2, h3, h4 {
+  font-weight:    $font-weight-heading;
+  line-height:    $line-height-heading;
+  letter-spacing: $letter-spc-heading;
+  color:          $font-color-heading;
+}
+
+h1 { font-size: $font-size-h1; color: $font-color-heading; background: $font-bg-h1; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+h2 { font-size: $font-size-h2; }
+h3 { font-size: $font-size-h3; }
+h4 { font-size: $font-size-h4; }
+
+// ---------------------------------------------------
+// Outros elementos de texto
+// ---------------------------------------------------
+.numbers { font-size: $font-size-h2; font-weight: $font-weight-heading; color: $font-color-heading; }
+.footer__title { font-size: $font-size-h4; font-weight: $font-weight-heading; color: $font-color-heading; }
+
+small { font-size: $font-size-small; }
+
+.is-signature {
+  font-family: $font-family-signature;
+  font-size: $font-size-signature;
+  font-weight: $font-weight-signature;
+  text-transform: uppercase;
+  letter-spacing: $letter-spc-signature;
+}

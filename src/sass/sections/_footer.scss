@@ -1,0 +1,45 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+
+$footer-bg-color: token.$color-lighter;
+$footer-border-color: token.$color-border;
+
+footer {
+  background-color: $footer-bg-color;
+  border-top: 1px solid $footer-border-color;
+
+  .footer__nav { padding-block: calc(token.$gutter * 2); @include mix.respond(lg) { gap: calc(token.$gutter * 2); } }
+  .footer__list {
+    gap: 0;
+
+    li {
+      .footer__link {
+        display: inline-block;
+        padding-block: calc(token.$gutter / 3);
+      }
+
+      &:first-child .footer__link { padding-top: 0; }
+      &:last-child .footer__link { padding-bottom: 0; }
+    }
+  }
+
+  hr { border: 1px solid $footer-border-color; }
+
+  .footer__bottom {
+      @include mix.flex($justify: space-between, $align: center, $gap: token.$gutter);
+      padding-block: token.$gutter;
+      line-height: token.$lh-none;
+
+      @include mix.respond(sm) { flex-direction: column; text-align: center; }
+
+      .footer__credits {
+         @include mix.flex($justify: center, $align: center, $gap: calc(token.$gutter / 3));
+
+         small {
+            @include mix.flex($direction: row, $justify: center, $align: baseline, $gap: calc(token.$gutter / 6));
+
+            a { @include mix.flex($direction: row, $gap: calc(token.$gutter / 10)); }
+         }
+      }
+   }
+}

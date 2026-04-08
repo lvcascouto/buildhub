@@ -1,0 +1,28 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+@use "../abstracts/functions" as fn;
+
+.hero {
+   position: relative;
+   background-color: token.$color-lighter;
+   background-image: 
+   linear-gradient(to right, rgba(token.$color-border, 0.3) 1px, transparent 1px),
+   linear-gradient(to bottom, rgba(token.$color-border, 0.3) 1px, transparent 1px);
+   background-size: 48px 48px; 
+   mask-image: radial-gradient(ellipse at 20% 50%, black 60%, transparent 100%);
+   -webkit-mask-image: radial-gradient(ellipse at 20% 50%, black 60%, transparent 100%);
+   scroll-margin-top: 63px;
+
+   &__container {
+      min-height: calc(100vh - 63px);
+      min-height: calc(100dvh - 63px);
+   }
+
+   &__text { max-width: 90%; }
+   &__buttons {
+      @include mix.respond(xs) {
+         gap: calc(token.$gutter / 2);
+         flex-direction: column;
+      }
+   }   
+}

@@ -1,0 +1,158 @@
+@use "../abstracts/tokens" as token;
+@use "../abstracts/mixins" as mix;
+
+// ===================================================
+// AXIS — BUTTON (Structural Component)
+// Neutral, scalable, token-driven
+// ===================================================
+
+// ---------------------------------------------------
+// Semantic Button Tokens
+// ---------------------------------------------------
+$gap-btn:         token.$space-ui-2;
+$line-height-btn: token.$lh-none;
+$transition-btn:  token.$duration-200 token.$ease-standard;
+$rd-btn:          token.$radius-sm;
+
+$op-dsbld-btn:    token.$opacity-60;
+$rd-full-round:   token.$radius-full;
+
+$padding-btn-sm:  token.$space-ui-8  token.$space-ui-16;
+$padding-btn-md:  token.$space-ui-10 token.$space-ui-20;
+$padding-btn-lg:  token.$space-ui-14 token.$space-ui-24;
+$padding-btn-xl:  token.$space-ui-16 token.$space-ui-32;
+
+$border-color-btn: token.$color-border;
+
+// ---------------------------------------------------
+// Semantic Button Tokens - Buidhub
+// ---------------------------------------------------
+$bg-primary-btn:       token.$color-primary;
+$color-primary-btn:    token.$color-white;
+$op-hover-primary-btn: token.$opacity-80;
+
+$bg-secondary-btn:           token.$color-light;
+$color-secondary-btn:        token.$color-primary;
+$bg-hover-secondary-btn:     token.$color-gray-75;
+$border-hover-secondary-btn: token.$color-gray-85;
+
+// ---------------------------------------------------
+// Button Default
+// ---------------------------------------------------
+.button {
+  @include mix.flex($justify: center, $align: center, $gap: $gap-btn);
+
+  font-weight: token.$weight-500; // Medium
+  padding: 0;
+  background-color: transparent;
+  border: 1px solid $border-color-btn;
+  border-radius: $rd-btn;
+  line-height: $line-height-btn;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+
+  transition:
+    background-color $transition-btn,
+    border-color $transition-btn,
+    opacity $transition-btn,
+    transform $transition-btn;
+
+  // ---------------------------------------------------
+  // Primary Button
+  // ---------------------------------------------------
+  &.is-primary {
+    background-color: $bg-primary-btn;
+    color: $color-primary-btn;
+    border: none;
+
+    &:hover,
+    &:focus-visible { opacity: $op-hover-primary-btn; &:not(.from-nav) { transform: translateY(-1px); } }
+
+    @include mix.respond(md) {
+      &.from-nav {
+        position: absolute;
+        top: -31%;
+        right: 0;
+        margin-right: token.$space-32;
+        padding: token.$space-ui-10 token.$space-ui-20;
+      }
+    }
+  }
+
+  // ---------------------------------------------------
+  // Secondary Button
+  // ---------------------------------------------------
+  &.is-secondary {
+    background-color: $bg-secondary-btn;
+    color: $color-secondary-btn;
+
+    &:hover,
+    &:focus-visible { background-color: $bg-hover-secondary-btn; border-color: $border-hover-secondary-btn; transform: translateY(-1px); }
+  }
+
+  // ---------------------------------------------------
+  // Button Disabled
+  // ---------------------------------------------------
+  &:disabled { cursor: not-allowed; opacity: $op-dsbld-btn; }
+
+  // ---------------------------------------------------
+  // Sizes Modifiers (required)
+  // ---------------------------------------------------
+  &.size-sm { padding: $padding-btn-sm; }
+  &.size-md { padding: $padding-btn-md; font-size: small; }
+  &.size-lg { padding: $padding-btn-lg; }
+  &.size-xl { padding: $padding-btn-xl; }
+
+  // ---------------------------------------------------
+  // Shapes Modifiers 
+  // ---------------------------------------------------
+  &.shape-square { aspect-ratio: 1 / 1; }
+  &.shape-circle { aspect-ratio: 1 / 1; border-radius: $rd-full-round; }
+
+  // ---------------------------------------------------
+  // Variant Modifiers 
+  // ---------------------------------------------------
+  &.is-pill { border-radius: $rd-full-round; }
+  &.is-ghost { text-decoration: underline; border: none; }
+}
+
+// ---------------------------------------------------
+// Link Buttons Default
+// ---------------------------------------------------
+
+// --- Navbar ---
+$font-color-link-nav: token.$color-secondary;
+$hover-color-link-nav: token.$color-primary;
+
+$font-size-link-footer: token.$font-14;
+$font-color-link-footer: token.$color-secondary;
+$hover-color-link-footer: token.$color-black;
+
+$signature-font-family: 'Clash Display', Arial, sans-serif;
+$hover-color-link-signature: token.$color-primary;
+
+.link {
+  display: inline-block;
+  text-decoration: none;
+  transition:
+   color $transition-btn,
+   text-shadow $transition-btn,
+   transform $transition-btn;
+
+  // --- Navbar ---
+  &.is-nav { color: $font-color-link-nav; &:hover, &:focus-visible { color: $hover-color-link-nav; } }
+
+  // --- Footer ---
+  &.is-footer { color: $font-color-link-footer; font-size: $font-size-link-footer; &:hover, &:focus-visible { color: $hover-color-link-footer; transform: translateX(3px) } }
+
+  &.is-signature {
+    font-family: $signature-font-family;
+
+    &:hover,
+    &:focus-visible { transform: translateX(3px); color: $hover-color-link-signature; }
+  }
+
+}
