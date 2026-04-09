@@ -68,9 +68,35 @@ $border-hover-secondary-btn: token.$color-gray-85;
     color: $color-primary-btn;
     border: none;
 
-    &:hover,
-    &:focus-visible { opacity: $op-hover-primary-btn; &:not(.from-nav) { transform: translateY(-1px); } }
+    // COMPORTAMENTO DESKTOP (Mouse)
+    @media (hover: hover) {
+      &:hover {
+        opacity: $op-hover-primary-btn;
+        &:not(.from-nav) { transform: translateY(-1px); }
+      }
 
+      // Volta pro estado inicial no clique
+      &:active { 
+        &:not(.from-nav) { transform: translateY(0); }
+      }
+    }
+
+    // ACESSIBILIDADE (Teclado)
+    &:focus-visible {
+      opacity: $op-hover-primary-btn;
+      &:not(.from-nav) {
+        transform: translateY(-1px);
+      }
+    }
+
+    // COMPORTAMENTO MOBILE (Touch)
+    @media (hover: none) {
+      &:active {
+        opacity: $op-hover-primary-btn;
+        transform: scale(0.98); // Esmaga no dedo
+      }
+    }
+            
     @include mix.respond(md) {
       &.from-nav {
         position: absolute;
@@ -89,10 +115,35 @@ $border-hover-secondary-btn: token.$color-gray-85;
     background-color: $bg-secondary-btn;
     color: $color-secondary-btn;
 
-    &:hover,
-    &:focus-visible { background-color: $bg-hover-secondary-btn; border-color: $border-hover-secondary-btn; transform: translateY(-1px); }
-  }
+    // COMPORTAMENTO DESKTOP (Mouse)
+    @media (hover: hover) {
+      &:hover {
+        background-color: $bg-hover-secondary-btn;
+        border-color: $border-hover-secondary-btn;
+        transform: translateY(-1px);
+      }
 
+      // Volta pro estado inicial no clique
+      &:active { transform: translateY(0); }
+    }
+
+    // ACESSIBILIDADE (Teclado)
+    &:focus-visible {
+      background-color: $bg-hover-secondary-btn;
+      border-color: $border-hover-secondary-btn;
+      transform: translateY(-1px);
+    }
+
+    // COMPORTAMENTO MOBILE (Touch)
+    @media (hover: none) {
+      &:active {
+        background-color: $bg-hover-secondary-btn;
+        border-color: $border-hover-secondary-btn;
+        transform: scale(0.98);
+      }
+    }
+  }
+    
   // ---------------------------------------------------
   // Button Disabled
   // ---------------------------------------------------
@@ -139,20 +190,29 @@ $hover-color-link-signature: token.$color-primary;
   text-decoration: none;
   transition:
    color $transition-btn,
-   text-shadow $transition-btn,
    transform $transition-btn;
 
   // --- Navbar ---
-  &.is-nav { color: $font-color-link-nav; &:hover, &:focus-visible { color: $hover-color-link-nav; } }
+  &.is-nav {
+    color: $font-color-link-nav;
+    
+    @media (hover: hover) { &:hover { color: $hover-color-link-nav; } }
+    &:active, &:focus-visible { color: $hover-color-link-nav; } 
+  }
 
   // --- Footer ---
-  &.is-footer { color: $font-color-link-footer; font-size: $font-size-link-footer; &:hover, &:focus-visible { color: $hover-color-link-footer; transform: translateX(3px) } }
+  &.is-footer {
+    color: $font-color-link-footer;
+    font-size: $font-size-link-footer;
+    
+    @media (hover: hover) { &:hover { color: $hover-color-link-footer; transform: translateX(3px) } }
+    &:active, &:focus-visible { color: $hover-color-link-footer; transform: translateX(3px); }
+  }
 
   &.is-signature {
     font-family: $signature-font-family;
 
-    &:hover,
-    &:focus-visible { transform: translateX(3px); color: $hover-color-link-signature; }
+    @media (hover: hover) { &:hover { transform: translateX(3px); color: $hover-color-link-signature; } }
+    &:active, &:focus-visible { transform: translateX(3px); color: $hover-color-link-signature; }
   }
-
 }

@@ -41,8 +41,27 @@ $pad-content-card: token.$space-ui-24;
   // Interactive State
   // ---------------------------------------------------
   &.is-interactive {
+    // COMPORTAMENTO DESKTOP (Mouse)
     @media (hover: hover) {
       &:hover {
+        background-color: $bg-color-card-hover;
+        border-color: $border-color-card-hover;
+        box-shadow: $shadow-card-hover;
+        transform: translateY(-3px);
+      }
+    }
+
+    // ACESSIBILIDADE (Teclado)
+    &:focus-visible {
+      background-color: $bg-color-card-hover;
+      border-color: $border-color-card-hover;
+      box-shadow: $shadow-card-hover;
+      transform: translateY(-3px);
+    }
+
+    // COMPORTAMENTO MOBILE (Touch)
+    @media (hover: none) {
+      &:active {
         background-color: $bg-color-card-hover;
         border-color: $border-color-card-hover;
         box-shadow: $shadow-card-hover;

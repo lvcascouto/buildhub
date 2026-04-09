@@ -33,7 +33,7 @@ footer {
       @include mix.respond(sm) { flex-direction: column; text-align: center; }
 
       .footer__credits {
-         @include mix.flex($justify: center, $align: center, $gap: calc(token.$gutter / 3));
+         @include mix.flex($justify: center, $align: center, $gap: calc(token.$gutter / 4));
 
          small {
             @include mix.flex($direction: row, $justify: center, $align: baseline, $gap: calc(token.$gutter / 6));
