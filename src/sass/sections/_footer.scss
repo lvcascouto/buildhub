@@ -23,7 +23,7 @@ footer {
     }
   }
 
-  hr { border: 1px solid $footer-border-color; }
+  hr { border: 1px solid rgba($footer-border-color, 0.5); }
 
   .footer__bottom {
       @include mix.flex($justify: space-between, $align: center, $gap: token.$gutter);
