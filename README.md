@@ -6,11 +6,11 @@
 
 **Landing Page de produto SaaS fictício**
 
-*Prática de arquitetura Sass com design system, sistema de grid e flexbox, JavaScript vanilla e práticas de acessibilidade*
+*Projeto de estudo e prática com arquitetura AXIS*
 
-[![Status](https://img.shields.io/badge/status-concluído-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)](https://lucas16716.github.io/lp-digitalbank/)&nbsp;
-[![Feito com AXIS](https://img.shields.io/badge/desenvolvido%20com-AXIS-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)](https://github.com/lucas16716/axis)&nbsp;
-[![Finalidade Estudo](https://img.shields.io/badge/finalidade-estudo-e8e4de?style=flat-square&labelColor=orange&color=1c1b2e)]()&nbsp;
+[![Status](https://img.shields.io/badge/status-concluído-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)](https://lvcascouto.github.io/buildhub/)&nbsp;
+[![Desenvolvido com AXIS](https://img.shields.io/badge/desenvolvido%20com-AXIS-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)](https://github.com/lvcascouto/axis)&nbsp;
+[![Finalidade](https://img.shields.io/badge/finalidade-estudo-e8e4de?style=flat-square&labelColor=orange&color=1c1b2e)]()&nbsp;
 [![Licença](https://img.shields.io/badge/licença-MIT-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](./LICENSE)
 
 </div>
@@ -22,32 +22,41 @@
   <a href="#estrutura">Estrutura</a>
 </p>
 
-<h2 id="projeto">PROJETO</h2>
+<br>
 
-O BuildHub é uma landing page de produto SaaS fictício para uma plataforma de aprendizado de programação. A interface foi gerada pelo Canva IA como ponto de partida — a partir dela, codifiquei tudo do zero com minha própria estrutura de código, aplicando o [AXIS](https://github.com/lucas16716/axis) como arquitetura Sass e explorando recursos que o desafio exigiu, como menu mobile CSS-only, sistema de grid responsivo e animação de contadores com JavaScript.
+## PROJETO
 
-🌐 [Acesse o projeto](https://lucas16716.github.io/buildhub/)
+O **BuildHub** é uma Landing Page de um produto SaaS fictício voltado para aprendizado de programação.
 
-<h2 id="o-que-pratiquei">O QUE PRATIQUEI</h2>
+A interface foi utilizada como ponto de partida a partir de um conceito visual gerado por IA. A partir dessa referência, toda a implementação foi desenvolvida do zero, utilizando a minha própria arquitetura Sass [AXIS](https://github.com/lvcascouto/axis) e explorando uma estrutura mais completa de componentes, layouts e interações.
 
-- 🏗️ **Arquitetura AXIS:** aplicação das cinco camadas em um projeto de produto real com mais seções e complexidade
-- 📐 **Sistema de grid responsivo:** uso de `grid-3`, `grid-2-md`, `grid-1-sm` e `grid-auto` para layouts adaptativos
-- 📱 **Menu mobile CSS-only:** navegação hambúrguer funcional com `<input type="checkbox">` sem JavaScript
-- 🎞️ **Animação de contadores:** `IntersectionObserver` com JavaScript vanilla para acionar contadores ao entrar na viewport da seção de resultados
-- ♿ **Acessibilidade:** aplicação rigorosa de conceitos de acessibilidade, exemplos como: `aria-labelledby`, `aria-hidden`, `sr-only`, `aria-label` em links e controles interativos, navegação por teclado (`:focus-visible` ring), além de uma estrutura completamente semântica
-- 🔍 **SEO e social:** Open Graph, Twitter Card, canonical URL e keywords configurados
-- ⚡ **Otimização de produção:** CSS e JS minificados para produção
+O projeto também serviu para aprofundar a aplicação de **JavaScript vanilla, sistemas de grid e Flexbox, acessibilidade, SEO e otimização de arquivos para produção**.
 
-<h2 id="tecnologias">TECNOLOGIAS</h2>
+🌐 [Acesse o projeto](https://lvcascouto.github.io/buildhub/)
+
+## O QUE PRATIQUEI
+
+- **Arquitetura AXIS** — aplicação das cinco camadas da arquitetura em uma interface com maior quantidade de seções e componentes
+- **Design system** — utilização de tokens semânticos para cores, tipografia, espaçamento e outros elementos visuais
+- **Sistema de grid responsivo** — criação de estruturas adaptativas com diferentes configurações de colunas para cada breakpoint
+- **Menu mobile CSS-only** — implementação da navegação mobile utilizando `<input type="checkbox">`, sem dependência de JavaScript
+- **Animação de contadores** — utilização de `IntersectionObserver` com JavaScript vanilla para iniciar os contadores quando a seção entra na viewport
+- **Acessibilidade** — aplicação de estrutura semântica, atributos ARIA, `sr-only`, `aria-label`, `aria-hidden` e estados de foco com `:focus-visible`
+- **SEO e compartilhamento social** — configuração de canonical URL, keywords, Open Graph e Twitter Card
+- **Otimização de produção** — utilização de arquivos CSS e JavaScript minificados na produção
+
+## TECNOLOGIAS
 
 | Tecnologia | Uso |
 |---|---|
-| HTML5 | Código semântico, acessível e completo com meta tags de SEO e Open Graph |
-| Sass (SCSS) | Arquitetura modular AXIS com design tokens |
-| JavaScript | Animação de contadores com `IntersectionObserver` e fechamento automático do menu toggle |
-| CSS | Compilado e minificado via Live Sass Compiler |
+| HTML5 | Estrutura semântica e acessível, com metadados de SEO e Open Graph |
+| Sass/SCSS | Arquitetura modular AXIS e organização dos estilos |
+| CSS3 | Layouts responsivos, Grid, Flexbox e interações visuais |
+| JavaScript ES6+ | Interações, menu mobile e animação dos contadores |
+| Live Sass Compiler | Compilação dos arquivos Sass/SCSS |
+| Git/GitHub | Versionamento e publicação do projeto |
 
-<h2 id="estrutura">ESTRUTURA</h2>
+## ESTRUTURA
 
 ```
 buildhub/
@@ -66,18 +75,17 @@ buildhub/
 │   └── sass/
 │       ├── abstracts/       → Tokens, funções e mixins (AXIS)
 │       ├── base/            → Reset, tipografia, global e utilitários (AXIS)
-│       ├── layout/          → Container, flex e grid (AXIS)
-│       ├── components/      → Button, card, badge e link (AXIS)
-│       ├── sections/        → header, hero, features, results, contact, footer
-│       └── main.scss        → Ponto de entrada único
-└── index.html
+│       ├── layout/          → Container, flexbox e grid (AXIS)
+│       ├── components/      → Componentes reutilizáveis (AXIS)
+│       ├── sections/        → Estilos específicos de cada seção
+│       └── main.scss        → Ponto de entrada da arquitetura
+└── index.html               → Página principal
 ```
 
-<h2>📝 LICENÇA</h2>
+## LICENÇA
 
 Este projeto está licenciado sob a licença MIT — veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 
-<h2>🧑🏻‍💻 AUTOR</h2>
-
-Desenvolvido por [Lucas Couto](https://linkedin.com/in/lucas-coutoti).  
-Veja meu trabalho em [Lucas Code](https://bio.site/lucascode).
+## AUTOR 
+Desenvolvido por [Lucas Couto](https://linkedin.com/in/lucascouto-dev).  
+Veja meu trabalho em [Lucas Code](https://lvcascouto.com.br).
