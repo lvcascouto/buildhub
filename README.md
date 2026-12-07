@@ -1,6 +1,6 @@
 <div align="center">
 
-# <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/logotipo-buildhub-light.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/logotipo-buildhub.svg" /><img src="assets/svg/logotipo-buildhub.svg" width="300" height="60" alt="Logo Buildhub" /></picture>
+# <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/logotipo-buildhub-light.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/logotipo-buildhub.svg" /><img src="assets/svg/logotipo-buildhub-light.svg" width="60" alt="Logo Buildhub" /></picture>
 
 **Landing Page de produto SaaS fictício**
 
