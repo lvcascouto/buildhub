@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/favicon/favicon-32x32.svg" width="90" height="90" alt="Logo BuildHub"/>
+<img src="assets/svg/logotipo-buildhub.svg" width="90" height="130" alt="Logo BuildHub"/>
 
 # buildhub
 
